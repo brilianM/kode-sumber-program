@@ -1,0 +1,7 @@
+Metrik,Storage,Mean,Median,Std,Skewness,Kurtosis,Interpretasi Skew
+tps,gp3,2816.8,3086.47,390.47,-0.747,-1.426,Moderat
+tps,io2,2502.74,3038.09,630.32,-0.329,-1.883,Normal
+latency_ms,gp3,5.8,5.18,0.9,0.782,-1.299,Moderat
+latency_ms,io2,6.86,5.27,1.89,0.39,-1.791,Normal
+dead_tup_mean,gp3,1055929.87,1256309.41,288522.22,-0.786,-1.336,Moderat
+dead_tup_mean,io2,1082610.14,1251643.42,203254.18,-0.455,-1.684,Normal

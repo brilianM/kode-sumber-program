@@ -1,0 +1,13 @@
+Storage,Metrik,Faktor,H,p-value,Signifikan
+gp3,tps,scale_factor,53.342,0.0,Ya
+io2,tps,scale_factor,54.775,0.0,Ya
+gp3,latency_ms,scale_factor,53.388,0.0,Ya
+io2,latency_ms,scale_factor,54.857,0.0,Ya
+gp3,dead_tup_mean,scale_factor,54.39,0.0,Ya
+io2,dead_tup_mean,scale_factor,55.983,0.0,Ya
+gp3 vs io2,tps,storage @ sf=0.01,39.764,0.0,Ya
+gp3 vs io2,tps,storage @ sf=0.02,35.933,0.0,Ya
+gp3 vs io2,tps,storage @ sf=0.05,39.764,0.0,Ya
+gp3 vs io2,latency_ms,storage @ sf=0.01,39.765,0.0,Ya
+gp3 vs io2,latency_ms,storage @ sf=0.02,35.972,0.0,Ya
+gp3 vs io2,latency_ms,storage @ sf=0.05,39.815,0.0,Ya

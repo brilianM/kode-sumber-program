@@ -1,0 +1,13 @@
+Storage,Metrik,Faktor,H,p-value,Signifikan
+semua,tps,scale_factor,93.066,0.0,Ya
+semua,tps,cost_limit,2.913,0.233,Tidak
+semua,tps,naptime,0.147,0.9293,Tidak
+semua,tps,storage,44.547,0.0,Ya
+semua,latency_ms,scale_factor,93.104,0.0,Ya
+semua,latency_ms,cost_limit,2.929,0.2312,Tidak
+semua,latency_ms,naptime,0.129,0.9376,Tidak
+semua,latency_ms,storage,44.557,0.0,Ya
+semua,dead_tup_mean,scale_factor,109.387,0.0,Ya
+semua,dead_tup_mean,cost_limit,0.393,0.8215,Tidak
+semua,dead_tup_mean,naptime,0.104,0.9493,Tidak
+semua,dead_tup_mean,storage,6.473,0.011,Ya
